@@ -154,6 +154,9 @@
 
 #### Ruby on Rails
 * [Aprende a Programar con Ruby](https://github.com/rubysur/aprende.a.programar) #ruby #tutorial
+
+#### Regular expression
+* [Learn RegEx the easy way](https://github.com/ziishaned/learn-regex) #regEx #tutorial #tutorial
 <BR></BR>
 
 ## Miscellaneous
